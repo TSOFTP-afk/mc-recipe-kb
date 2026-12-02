@@ -1,0 +1,17 @@
+/target/
+/var/
+__pycache__/
+*.py[cod]
+/.venv/
+/.env
+/.env.*
+*.sqlite3
+*.sqlite3-*
+*.jar
+*.gguf
+*.npy
+
+# Local development records and experimental data tooling.
+/本地模型决策.md
+/配方版本增量更新计划.md
+/tools/prepare_semantic_index.py

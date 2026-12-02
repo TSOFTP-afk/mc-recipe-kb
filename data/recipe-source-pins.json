@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "upstream": "https://github.com/misode/mcmeta.git",
+  "release_manifest": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+  "baseline": "1.20.1",
+  "baseline_dir": "../minecraft-java-1.20.1-recipes",
+  "releases_without_tag": [
+    "1.0",
+    "1.1",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3",
+    "1.2.4",
+    "1.2.5",
+    "1.3.1",
+    "1.3.2",
+    "1.4.2",
+    "1.4.4",
+    "1.4.5",
+    "1.4.6",
+    "1.4.7",
+    "1.5.1",
+    "1.5.2",
+    "1.6.1",
+    "1.6.2",
+    "1.6.4",
+    "1.7.2",
+    "1.7.3",
+    "1.7.4",
+    "1.7.5",
+    "1.7.6",
+    "1.7.7",
+    "1.7.8",
+    "1.7.9",
+    "1.7.10",
+    "1.8",
+    "1.8.1",
+    "1.8.2",
+    "1.8.3",
+    "1.8.4",
+    "1.8.5",
+    "1.8.6",
+    "1.8.7",
+    "1.8.8",
+    "1.8.9",
+    "1.9",
+    "1.9.1",
+    "1.9.2",
+    "1.9.3",
+    "1.9.4",
+    "1.10",
+    "1.10.1",
+    "1.10.2",
+    "1.11",
+    "1.11.1",
+    "1.11.2",
+    "1.12",
+    "1.12.1",
+    "1.12.2",
+    "1.13",
+    "1.13.1",
+    "1.13.2"
+  ],
+  "versions": [
+    {
+      "version": "1.14",
+      "tag": "1.14-data",
+      "commit": "3eb8d9bf54717dbd526782cff32b4f246c9a0831",
+      "released_at": "2019-04-23T14:52:44+00:00",
+      "parent": "1.14.1",
+      "manifest": "versions/1.14/delta.json",
+      "default_recipes": 756,
+      "experimental_recipes": 0,
+      "semantic_sha256": "96964caa11444ab7a7b393708c7e5167b0085ee676aed576e3412d335f5cb0a5",
+      "source_sha256": "e1bc4c7b54c22daf9286c5bc2ee11dae98648ef50b9bb915f582c4b2529f761f",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.14.1",
+      "tag": "1.14.1-data",
+      "commit": "4513fc714cb373c9c377ae0f67e5874f290cb1a1",
+      "released_at": "2019-05-13T11:10:12+00:00",
+      "parent": "1.14.2",
+      "manifest": "versions/1.14.1/delta.json",
+      "default_recipes": 756,
+      "experimental_recipes": 0,
+      "semantic_sha256": "96964caa11444ab7a7b393708c7e5167b0085ee676aed576e3412d335f5cb0a5",
+      "source_sha256": "e1bc4c7b54c22daf9286c5bc2ee11dae98648ef50b9bb915f582c4b2529f761f",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.14.2",
+      "tag": "1.14.2-data",
+      "commit": "21ac80542675a4e3bd5698ae4fd2389ada2ff274",
+      "released_at": "2019-05-27T11:48:25+00:00",
+      "parent": "1.14.3",
+      "manifest": "versions/1.14.2/delta.json",
+      "default_recipes": 756,
+      "experimental_recipes": 0,
+      "semantic_sha256": "96964caa11444ab7a7b393708c7e5167b0085ee676aed576e3412d335f5cb0a5",
+      "source_sha256": "e1bc4c7b54c22daf9286c5bc2ee11dae98648ef50b9bb915f582c4b2529f761f",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 1,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.14.3",
+      "tag": "1.14.3-data",
+      "commit": "de01ca5e18269e86b1fadc04d7419cc0d1305ff1",
+      "released_at": "2019-06-24T12:52:52+00:00",
+      "parent": "1.14.4",
+      "manifest": "versions/1.14.3/delta.json",
+      "default_recipes": 757,
+      "experimental_recipes": 0,
+      "semantic_sha256": "4e216a7ff0ad1c20eea71b1360c7e60a91a6aa4ea5fd7cf979d11ca5cbd6de13",
+      "source_sha256": "76e15bffc6e8c07e5ccbaedebc416c5c19e978d08b79954b88dd1c854cd55fb8",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.14.4",
+      "tag": "1.14.4-data",
+      "commit": "e4250f0177d3c8a0d76b161e53edd8cceeaedbe8",
+      "released_at": "2019-07-19T09:25:47+00:00",
+      "parent": "1.15",
+      "manifest": "versions/1.14.4/delta.json",
+      "default_recipes": 757,
+      "experimental_recipes": 0,
+      "semantic_sha256": "4e216a7ff0ad1c20eea71b1360c7e60a91a6aa4ea5fd7cf979d11ca5cbd6de13",
+      "source_sha256": "76e15bffc6e8c07e5ccbaedebc416c5c19e978d08b79954b88dd1c854cd55fb8",
+      "delta_counts": {
+        "added": 1,
+        "modified": 2,
+        "removed": 12,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.15",
+      "tag": "1.15-data",
+      "commit": "4fa8daa11393ed18dd44c89769f87cf1c0e21b83",
+      "released_at": "2019-12-09T13:13:38+00:00",
+      "parent": "1.15.1",
+      "manifest": "versions/1.15/delta.json",
+      "default_recipes": 768,
+      "experimental_recipes": 0,
+      "semantic_sha256": "0e812b04d000836b8da087301749b872c02109cdb60e584ee17ce068b5ba6e08",
+      "source_sha256": "cbed1e759d1d8a1d8817b9bc56babf926d0488ef2ab85f152fcc385e0e4e3cca",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.15.1",
+      "tag": "1.15.1-data",
+      "commit": "d2b832666c8a066649b31c7f368e32e0b6dd5388",
+      "released_at": "2019-12-16T10:29:47+00:00",
+      "parent": "1.15.2",
+      "manifest": "versions/1.15.1/delta.json",
+      "default_recipes": 768,
+      "experimental_recipes": 0,
+      "semantic_sha256": "0e812b04d000836b8da087301749b872c02109cdb60e584ee17ce068b5ba6e08",
+      "source_sha256": "cbed1e759d1d8a1d8817b9bc56babf926d0488ef2ab85f152fcc385e0e4e3cca",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.15.2",
+      "tag": "1.15.2-data",
+      "commit": "b4ca798c8a3dfbf50554a6cbb23537e65f97fbdb",
+      "released_at": "2020-01-17T10:03:52+00:00",
+      "parent": "1.16",
+      "manifest": "versions/1.15.2/delta.json",
+      "default_recipes": 768,
+      "experimental_recipes": 0,
+      "semantic_sha256": "0e812b04d000836b8da087301749b872c02109cdb60e584ee17ce068b5ba6e08",
+      "source_sha256": "cbed1e759d1d8a1d8817b9bc56babf926d0488ef2ab85f152fcc385e0e4e3cca",
+      "delta_counts": {
+        "added": 0,
+        "modified": 15,
+        "removed": 91,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16",
+      "tag": "1.16-data",
+      "commit": "6bfb446f221419b249eb1554cbd8da4b51277d5d",
+      "released_at": "2020-06-23T16:20:52+00:00",
+      "parent": "1.16.1",
+      "manifest": "versions/1.16/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "1115144311b7f060192fd951d90a778870ba9788d797ee0ed188ef3f3f4be0de",
+      "source_sha256": "35e98ff952adfc42752aea04fa504f5a7d39677d9bab25d78a4e57d1df4e8613",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16.1",
+      "tag": "1.16.1-data",
+      "commit": "06290cfcf5147056d8394310cda4e3c658fcd6a1",
+      "released_at": "2020-06-24T10:31:40+00:00",
+      "parent": "1.16.2",
+      "manifest": "versions/1.16.1/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "1115144311b7f060192fd951d90a778870ba9788d797ee0ed188ef3f3f4be0de",
+      "source_sha256": "35e98ff952adfc42752aea04fa504f5a7d39677d9bab25d78a4e57d1df4e8613",
+      "delta_counts": {
+        "added": 0,
+        "modified": 2,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16.2",
+      "tag": "1.16.2-data",
+      "commit": "69b4c7d926bbc5081288aca0ce447cb75848ffef",
+      "released_at": "2020-08-11T10:13:46+00:00",
+      "parent": "1.16.3",
+      "manifest": "versions/1.16.2/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "d8bbc589c061857e64a207669580a68d1e61565e3da574a75abad6ff10ea0fd3",
+      "source_sha256": "c5af7ceada85c5802b622c293c34173262436ce4961aa7d8a481edbb6d4b66da",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16.3",
+      "tag": "1.16.3-data",
+      "commit": "60499bad7868261bcd89b1adc994cc36cb9cba7a",
+      "released_at": "2020-09-10T13:42:37+00:00",
+      "parent": "1.16.4",
+      "manifest": "versions/1.16.3/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "d8bbc589c061857e64a207669580a68d1e61565e3da574a75abad6ff10ea0fd3",
+      "source_sha256": "c5af7ceada85c5802b622c293c34173262436ce4961aa7d8a481edbb6d4b66da",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16.4",
+      "tag": "1.16.4-data",
+      "commit": "8b869bbaaedef070ef9b632007edf6b17daf96ad",
+      "released_at": "2020-10-29T15:49:37+00:00",
+      "parent": "1.16.5",
+      "manifest": "versions/1.16.4/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "d8bbc589c061857e64a207669580a68d1e61565e3da574a75abad6ff10ea0fd3",
+      "source_sha256": "c5af7ceada85c5802b622c293c34173262436ce4961aa7d8a481edbb6d4b66da",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.16.5",
+      "tag": "1.16.5-data",
+      "commit": "cd112df1587b036c0e4b3a3bfbdcc36f69838525",
+      "released_at": "2021-01-14T16:05:32+00:00",
+      "parent": "1.17",
+      "manifest": "versions/1.16.5/delta.json",
+      "default_recipes": 859,
+      "experimental_recipes": 0,
+      "semantic_sha256": "d8bbc589c061857e64a207669580a68d1e61565e3da574a75abad6ff10ea0fd3",
+      "source_sha256": "c5af7ceada85c5802b622c293c34173262436ce4961aa7d8a481edbb6d4b66da",
+      "delta_counts": {
+        "added": 16,
+        "modified": 12,
+        "removed": 215,
+        "source_changes": 8
+      }
+    },
+    {
+      "version": "1.17",
+      "tag": "1.17-data",
+      "commit": "f4387e9f5a8adda84494d74605180f1cea3125e8",
+      "released_at": "2021-06-08T11:00:40+00:00",
+      "parent": "1.17.1",
+      "manifest": "versions/1.17/delta.json",
+      "default_recipes": 1058,
+      "experimental_recipes": 0,
+      "semantic_sha256": "50a222ffb8d8db3bd858bed432590e9e1ee1f12f307bea1bfdf45cd4ea230612",
+      "source_sha256": "9d22af1cedadc93cc29cb44f64ee6b6ddc86c422cb8e18611cdf2cc840ef3034",
+      "delta_counts": {
+        "added": 0,
+        "modified": 4,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.17.1",
+      "tag": "1.17.1-data",
+      "commit": "65de3f17a5cdaa237bb1ca2d29b8df8149c57d27",
+      "released_at": "2021-07-06T12:01:34+00:00",
+      "parent": "1.18",
+      "manifest": "versions/1.17.1/delta.json",
+      "default_recipes": 1058,
+      "experimental_recipes": 0,
+      "semantic_sha256": "50455038544cc5c8a725e58fc9453341a3224e87a76d16e3b811087ed14836e6",
+      "source_sha256": "bfb79d1d30c84a2a919d7550d2ddd84d335e937eba6093f2d49617cecd21e66c",
+      "delta_counts": {
+        "added": 0,
+        "modified": 24,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.18",
+      "tag": "1.18-data",
+      "commit": "cf5ae66744ba6643b80ac48504ad54feb64a7882",
+      "released_at": "2021-11-30T09:16:29+00:00",
+      "parent": "1.18.1",
+      "manifest": "versions/1.18/delta.json",
+      "default_recipes": 1058,
+      "experimental_recipes": 0,
+      "semantic_sha256": "fa35ed5bff1b7b3ee6c52ffe3be17044512255dbe7e1250589ec6658aa04bc92",
+      "source_sha256": "a5c70cca5d826720b390f674d6da596f548ec0f6e1b46c713f66c835eb001e83",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.18.1",
+      "tag": "1.18.1-data",
+      "commit": "337e44a358c3420f5d751b35c4fc562cbf433cd2",
+      "released_at": "2021-12-10T08:23:00+00:00",
+      "parent": "1.18.2",
+      "manifest": "versions/1.18.1/delta.json",
+      "default_recipes": 1058,
+      "experimental_recipes": 0,
+      "semantic_sha256": "fa35ed5bff1b7b3ee6c52ffe3be17044512255dbe7e1250589ec6658aa04bc92",
+      "source_sha256": "a5c70cca5d826720b390f674d6da596f548ec0f6e1b46c713f66c835eb001e83",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.18.2",
+      "tag": "1.18.2-data",
+      "commit": "75a6d3494c336401429531ab0967f46e2b0f1e59",
+      "released_at": "2022-02-28T10:42:45+00:00",
+      "parent": "1.19",
+      "manifest": "versions/1.18.2/delta.json",
+      "default_recipes": 1058,
+      "experimental_recipes": 0,
+      "semantic_sha256": "fa35ed5bff1b7b3ee6c52ffe3be17044512255dbe7e1250589ec6658aa04bc92",
+      "source_sha256": "a5c70cca5d826720b390f674d6da596f548ec0f6e1b46c713f66c835eb001e83",
+      "delta_counts": {
+        "added": 0,
+        "modified": 4,
+        "removed": 31,
+        "source_changes": 925
+      }
+    },
+    {
+      "version": "1.19",
+      "tag": "1.19-data",
+      "commit": "9abbdac952158c32423ced46302c663b805783fb",
+      "released_at": "2022-06-07T09:42:18+00:00",
+      "parent": "1.19.1",
+      "manifest": "versions/1.19/delta.json",
+      "default_recipes": 1089,
+      "experimental_recipes": 0,
+      "semantic_sha256": "309800b6fb0e5b6d98a07b07719d62e924ac5fa3a7af0b64623a2ed50a8020c5",
+      "source_sha256": "7de5c0c3cd71222cd0ce0b12473191304b721201762e4c4fefbac031ced5d65e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.19.1",
+      "tag": "1.19.1-data",
+      "commit": "73b6012ef9b6edfbe76f87cbcb3c6347a72bed9f",
+      "released_at": "2022-07-27T09:25:33+00:00",
+      "parent": "1.19.2",
+      "manifest": "versions/1.19.1/delta.json",
+      "default_recipes": 1089,
+      "experimental_recipes": 0,
+      "semantic_sha256": "309800b6fb0e5b6d98a07b07719d62e924ac5fa3a7af0b64623a2ed50a8020c5",
+      "source_sha256": "7de5c0c3cd71222cd0ce0b12473191304b721201762e4c4fefbac031ced5d65e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.19.2",
+      "tag": "1.19.2-data",
+      "commit": "73c7fd2e80a9f4a97798e461556611187ab29d39",
+      "released_at": "2022-08-05T11:57:05+00:00",
+      "parent": "1.19.3",
+      "manifest": "versions/1.19.2/delta.json",
+      "default_recipes": 1089,
+      "experimental_recipes": 0,
+      "semantic_sha256": "309800b6fb0e5b6d98a07b07719d62e924ac5fa3a7af0b64623a2ed50a8020c5",
+      "source_sha256": "7de5c0c3cd71222cd0ce0b12473191304b721201762e4c4fefbac031ced5d65e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 879,
+        "removed": 28,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.19.3",
+      "tag": "1.19.3-data",
+      "commit": "e7034dbd1f202250fbae9e6e155a5d76e3d30450",
+      "released_at": "2022-12-07T08:17:18+00:00",
+      "parent": "1.19.4",
+      "manifest": "versions/1.19.3/delta.json",
+      "default_recipes": 1089,
+      "experimental_recipes": 28,
+      "semantic_sha256": "ce33d4d2536b750c7297fa858cd69f8b53686704635b7a9d7d890929c7c9f9e9",
+      "source_sha256": "af77ff259c7b7d196a62b34813918907ee2ac0b62682928c5e29d890a17d989f",
+      "delta_counts": {
+        "added": 0,
+        "modified": 575,
+        "removed": 52,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.19.4",
+      "tag": "1.19.4-data",
+      "commit": "8252860f9beb6696824161b8b4b04ada5ae939dd",
+      "released_at": "2023-03-14T12:56:18+00:00",
+      "parent": "1.20",
+      "manifest": "versions/1.19.4/delta.json",
+      "default_recipes": 1089,
+      "experimental_recipes": 80,
+      "semantic_sha256": "26d7860566c6f718193623eb4af56b9eccc087caf7eb805bc624d30dec5720f6",
+      "source_sha256": "71d41d9938a38a084db810efa9c1450f720644705bcdb0b9ceb9f9c15a21adb8",
+      "delta_counts": {
+        "added": 124,
+        "modified": 10,
+        "removed": 130,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20",
+      "tag": "1.20-data",
+      "commit": "af873338891dd67772ae15a4b337b48ec6830125",
+      "released_at": "2023-06-02T08:36:17+00:00",
+      "parent": "1.20.1",
+      "manifest": "versions/1.20/delta.json",
+      "default_recipes": 1174,
+      "experimental_recipes": 1,
+      "semantic_sha256": "5ef5bce1ccd8c4c99b38543084f84865705987e4ce4c4c549719e9d639fbc032",
+      "source_sha256": "bacceacae5da8955c14c43a871631b591f06f68d4a74688093cbb62db0bbbf27",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20.1",
+      "tag": "1.20.1-data",
+      "commit": "2dedcb96cc58788e8b0206c93ae5e61faea2ed19",
+      "released_at": "2023-06-12T13:25:51+00:00",
+      "parent": null,
+      "manifest": null,
+      "default_recipes": 1174,
+      "experimental_recipes": 1,
+      "semantic_sha256": "5ef5bce1ccd8c4c99b38543084f84865705987e4ce4c4c549719e9d639fbc032",
+      "source_sha256": "bacceacae5da8955c14c43a871631b591f06f68d4a74688093cbb62db0bbbf27",
+      "delta_counts": {}
+    },
+    {
+      "version": "1.20.2",
+      "tag": "1.20.2-data",
+      "commit": "c6fffa5e58ec7ffb7607ca500519295eeb68fa68",
+      "released_at": "2023-09-20T09:02:57+00:00",
+      "parent": "1.20.1",
+      "manifest": "versions/1.20.2/delta.json",
+      "default_recipes": 1174,
+      "experimental_recipes": 1,
+      "semantic_sha256": "932462b469b426a5ca38da1d6bb7c2be3d68134b64ccf29b7ef997525ba8b4f1",
+      "source_sha256": "2c97a6e2a1935365f3bd79a0f37757579b845229bbad4e0fc58b94d529da93e6",
+      "delta_counts": {
+        "added": 0,
+        "modified": 2,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20.3",
+      "tag": "1.20.3-data",
+      "commit": "4f9568cf6e18fde2d42f4df5e3f474ffb4555990",
+      "released_at": "2023-12-04T12:10:32+00:00",
+      "parent": "1.20.2",
+      "manifest": "versions/1.20.3/delta.json",
+      "default_recipes": 1174,
+      "experimental_recipes": 124,
+      "semantic_sha256": "1afed6f651dd1b36900b7f07bbd83a924d914e0d2c25145b0107b5b8135a555d",
+      "source_sha256": "8f5e81d7c1933142f6148c6407acb993a5e5965a7ffe6ecf612a3e79ada1c236",
+      "delta_counts": {
+        "added": 123,
+        "modified": 590,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20.4",
+      "tag": "1.20.4-data",
+      "commit": "16d9f1b62461b12992e32236e46333d6036a40e7",
+      "released_at": "2023-12-07T12:56:20+00:00",
+      "parent": "1.20.3",
+      "manifest": "versions/1.20.4/delta.json",
+      "default_recipes": 1174,
+      "experimental_recipes": 124,
+      "semantic_sha256": "1afed6f651dd1b36900b7f07bbd83a924d914e0d2c25145b0107b5b8135a555d",
+      "source_sha256": "8f5e81d7c1933142f6148c6407acb993a5e5965a7ffe6ecf612a3e79ada1c236",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20.5",
+      "tag": "1.20.5-data",
+      "commit": "29fd83e6c55cfdc305d559108371946af8a68f92",
+      "released_at": "2024-04-23T11:54:12+00:00",
+      "parent": "1.20.4",
+      "manifest": "versions/1.20.5/delta.json",
+      "default_recipes": 1175,
+      "experimental_recipes": 130,
+      "semantic_sha256": "d1385749e61e6aaad663c68b326ffd82c85b481ed3899ea8bf26bc17b7523966",
+      "source_sha256": "7d33fadd95e4ddce85619c6f7f942d9fc1d67b91215e6e0f04f22c7276cab25e",
+      "delta_counts": {
+        "added": 7,
+        "modified": 1268,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.20.6",
+      "tag": "1.20.6-data",
+      "commit": "211174d69ecba5e4dc8f31466dfa006225223812",
+      "released_at": "2024-04-29T12:40:45+00:00",
+      "parent": "1.20.5",
+      "manifest": "versions/1.20.6/delta.json",
+      "default_recipes": 1175,
+      "experimental_recipes": 130,
+      "semantic_sha256": "d1385749e61e6aaad663c68b326ffd82c85b481ed3899ea8bf26bc17b7523966",
+      "source_sha256": "7d33fadd95e4ddce85619c6f7f942d9fc1d67b91215e6e0f04f22c7276cab25e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21",
+      "tag": "1.21-data",
+      "commit": "b174903c237b713b518b3a7dc29aba96c7210315",
+      "released_at": "2024-06-13T08:24:03+00:00",
+      "parent": "1.20.6",
+      "manifest": "versions/1.21/delta.json",
+      "default_recipes": 1290,
+      "experimental_recipes": 1,
+      "semantic_sha256": "a917216512316aaad0061e4857351d1c2eea8021b9a762ded527f381619c7397",
+      "source_sha256": "c96834edc8f64dec406615c702a9be3ef9b42d16d1a631ad2c023129ea9253a8",
+      "delta_counts": {
+        "added": 115,
+        "modified": 0,
+        "removed": 129,
+        "source_changes": 1176
+      }
+    },
+    {
+      "version": "1.21.1",
+      "tag": "1.21.1-data",
+      "commit": "aacd2a457333b258d044a642f38270c8cddbc628",
+      "released_at": "2024-08-08T12:24:45+00:00",
+      "parent": "1.21",
+      "manifest": "versions/1.21.1/delta.json",
+      "default_recipes": 1290,
+      "experimental_recipes": 1,
+      "semantic_sha256": "a917216512316aaad0061e4857351d1c2eea8021b9a762ded527f381619c7397",
+      "source_sha256": "c96834edc8f64dec406615c702a9be3ef9b42d16d1a631ad2c023129ea9253a8",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.2",
+      "tag": "1.21.2-data",
+      "commit": "5418efd08297d7d934d4cccf74db4672887adc78",
+      "released_at": "2024-10-22T09:58:55+00:00",
+      "parent": "1.21.1",
+      "manifest": "versions/1.21.2/delta.json",
+      "default_recipes": 1337,
+      "experimental_recipes": 16,
+      "semantic_sha256": "0dbb58cce12dcdff10c95ce8115868d600bc5e0fc455ecb1dd285c19fe11610b",
+      "source_sha256": "c44b976682c45ddfbbdd6d1967a429cb5b1e939bf3a075cb85582dcb52c2e7a4",
+      "delta_counts": {
+        "added": 65,
+        "modified": 1276,
+        "removed": 3,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.3",
+      "tag": "1.21.3-data",
+      "commit": "01d29eb3fbe000efd47e55b8c813b1ba83a3ff18",
+      "released_at": "2024-10-23T12:28:15+00:00",
+      "parent": "1.21.2",
+      "manifest": "versions/1.21.3/delta.json",
+      "default_recipes": 1337,
+      "experimental_recipes": 16,
+      "semantic_sha256": "0dbb58cce12dcdff10c95ce8115868d600bc5e0fc455ecb1dd285c19fe11610b",
+      "source_sha256": "c44b976682c45ddfbbdd6d1967a429cb5b1e939bf3a075cb85582dcb52c2e7a4",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.4",
+      "tag": "1.21.4-data",
+      "commit": "277751c76153ac1a084813188ac7ceea2028b625",
+      "released_at": "2024-12-03T10:12:57+00:00",
+      "parent": "1.21.3",
+      "manifest": "versions/1.21.4/delta.json",
+      "default_recipes": 1370,
+      "experimental_recipes": 0,
+      "semantic_sha256": "5d72ab4247c7dfc1a5af7935d88f056708469787b59c9a546f0ce90d18a6633c",
+      "source_sha256": "7581eb7c23d0dd477582859c0095b794d7f2f7a4f41dae4b22aa9ce16d4f6b34",
+      "delta_counts": {
+        "added": 33,
+        "modified": 10,
+        "removed": 16,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.5",
+      "tag": "1.21.5-data",
+      "commit": "cc1b743e8f26957d1fa3fcf81c80c6665a29b68c",
+      "released_at": "2025-03-25T12:14:58+00:00",
+      "parent": "1.21.4",
+      "manifest": "versions/1.21.5/delta.json",
+      "default_recipes": 1373,
+      "experimental_recipes": 0,
+      "semantic_sha256": "870759a24a2ffaa4b2174d7931d1329be71facef739210d10f0f8e1df096ae3f",
+      "source_sha256": "0e68f8f5b41f6f40d7bbc9af13706eedec4b1fdc32f47f773dadc1ff70533dfb",
+      "delta_counts": {
+        "added": 3,
+        "modified": 63,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.6",
+      "tag": "1.21.6-data",
+      "commit": "3dd3b32d2a13f3c5576c2a6f8c71014433e36be4",
+      "released_at": "2025-06-17T11:10:28+00:00",
+      "parent": "1.21.5",
+      "manifest": "versions/1.21.6/delta.json",
+      "default_recipes": 1407,
+      "experimental_recipes": 0,
+      "semantic_sha256": "dd12348a833d21c328b30e0c8fd823dd7ce8ebceb7dbd3f6762efecbdfad0aa6",
+      "source_sha256": "e8605d868aeb7f6f07dc9b4bf83b6e73afcaae036aa7e6617dcd7c7a978ba2d8",
+      "delta_counts": {
+        "added": 34,
+        "modified": 33,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.7",
+      "tag": "1.21.7-data",
+      "commit": "0cf46a773e941afde9062cac2412096e40c6343b",
+      "released_at": "2025-06-30T09:32:16+00:00",
+      "parent": "1.21.6",
+      "manifest": "versions/1.21.7/delta.json",
+      "default_recipes": 1407,
+      "experimental_recipes": 0,
+      "semantic_sha256": "dd12348a833d21c328b30e0c8fd823dd7ce8ebceb7dbd3f6762efecbdfad0aa6",
+      "source_sha256": "e8605d868aeb7f6f07dc9b4bf83b6e73afcaae036aa7e6617dcd7c7a978ba2d8",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.8",
+      "tag": "1.21.8-data",
+      "commit": "89c7054bcae0bcb1640d7c4a1462c69995f83b34",
+      "released_at": "2025-07-17T12:04:02+00:00",
+      "parent": "1.21.7",
+      "manifest": "versions/1.21.8/delta.json",
+      "default_recipes": 1407,
+      "experimental_recipes": 0,
+      "semantic_sha256": "dd12348a833d21c328b30e0c8fd823dd7ce8ebceb7dbd3f6762efecbdfad0aa6",
+      "source_sha256": "e8605d868aeb7f6f07dc9b4bf83b6e73afcaae036aa7e6617dcd7c7a978ba2d8",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.9",
+      "tag": "1.21.9-data",
+      "commit": "6f6f9210d90f4ec07b5738fa44704631a3207ec1",
+      "released_at": "2025-09-30T11:58:43+00:00",
+      "parent": "1.21.8",
+      "manifest": "versions/1.21.9/delta.json",
+      "default_recipes": 1461,
+      "experimental_recipes": 0,
+      "semantic_sha256": "927194ab402a63d93d1600a05f4ec25455789291ecd70633a16baf615a7e5b86",
+      "source_sha256": "e223f1fd82434c26d9fe774d82cd3127f4b2a9d8237bd7ac7bfb19e597a81a8b",
+      "delta_counts": {
+        "added": 55,
+        "modified": 13,
+        "removed": 1,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.10",
+      "tag": "1.21.10-data",
+      "commit": "afb6ac210373b06a564d1a79f13e030e425a1a54",
+      "released_at": "2025-10-07T09:17:23+00:00",
+      "parent": "1.21.9",
+      "manifest": "versions/1.21.10/delta.json",
+      "default_recipes": 1461,
+      "experimental_recipes": 0,
+      "semantic_sha256": "927194ab402a63d93d1600a05f4ec25455789291ecd70633a16baf615a7e5b86",
+      "source_sha256": "e223f1fd82434c26d9fe774d82cd3127f4b2a9d8237bd7ac7bfb19e597a81a8b",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "1.21.11",
+      "tag": "1.21.11-data",
+      "commit": "3458455b4b4537db37d6251a6ace1eed98d025a9",
+      "released_at": "2025-12-09T12:23:30+00:00",
+      "parent": "1.21.10",
+      "manifest": "versions/1.21.11/delta.json",
+      "default_recipes": 1470,
+      "experimental_recipes": 0,
+      "semantic_sha256": "dece48e989b81fa480eb4ee56ee5dc4cde858dde2a5bd5edf74a2ec22fc9c93b",
+      "source_sha256": "d0dafe36081480f0be449ae916dc7318ff36aaea43ded2e2045a46a2ee42475f",
+      "delta_counts": {
+        "added": 9,
+        "modified": 60,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "26.1",
+      "tag": "26.1-data",
+      "commit": "f3dbd1bb8cf6697de78c1e0e8ee6d404f0982dd7",
+      "released_at": "2026-03-24T12:11:04+00:00",
+      "parent": "1.21.11",
+      "manifest": "versions/26.1/delta.json",
+      "default_recipes": 1515,
+      "experimental_recipes": 0,
+      "semantic_sha256": "66165dbfaee159062e7346b1028bb4803c0fd0ca813677de532aa825802c3d54",
+      "source_sha256": "76341e9b140eee8f2b660f44f15e784c1a3d2852715fca5d1d73bd9bdf25630e",
+      "delta_counts": {
+        "added": 58,
+        "modified": 693,
+        "removed": 13,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "26.1.1",
+      "tag": "26.1.1-data",
+      "commit": "bcc39a4e931ee0ee14b27579c562a289d54f6369",
+      "released_at": "2026-04-01T09:06:36+00:00",
+      "parent": "26.1",
+      "manifest": "versions/26.1.1/delta.json",
+      "default_recipes": 1515,
+      "experimental_recipes": 0,
+      "semantic_sha256": "66165dbfaee159062e7346b1028bb4803c0fd0ca813677de532aa825802c3d54",
+      "source_sha256": "76341e9b140eee8f2b660f44f15e784c1a3d2852715fca5d1d73bd9bdf25630e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "26.1.2",
+      "tag": "26.1.2-data",
+      "commit": "deb1b597b08e0ad7bffff4b7d38410109d03fbe5",
+      "released_at": "2026-04-09T10:12:23+00:00",
+      "parent": "26.1.1",
+      "manifest": "versions/26.1.2/delta.json",
+      "default_recipes": 1515,
+      "experimental_recipes": 0,
+      "semantic_sha256": "66165dbfaee159062e7346b1028bb4803c0fd0ca813677de532aa825802c3d54",
+      "source_sha256": "76341e9b140eee8f2b660f44f15e784c1a3d2852715fca5d1d73bd9bdf25630e",
+      "delta_counts": {
+        "added": 0,
+        "modified": 0,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "26.2",
+      "tag": "26.2-data",
+      "commit": "4d12c0553e21e461085d08dcb2c5d412398c494e",
+      "released_at": "2026-06-16T12:03:33+00:00",
+      "parent": "26.1.2",
+      "manifest": "versions/26.2/delta.json",
+      "default_recipes": 1585,
+      "experimental_recipes": 0,
+      "semantic_sha256": "35b66dc59255e43699e1bcb1efa2b5525c09e79fc54446869d50ec78ac3ef669",
+      "source_sha256": "3b0bbfca7392c54e9a0d94ad5ec26d2e542b0fe72ad6822ab51c9b3353e5ba14",
+      "delta_counts": {
+        "added": 70,
+        "modified": 598,
+        "removed": 0,
+        "source_changes": 0
+      }
+    },
+    {
+      "version": "26.3",
+      "tag": "26.3-data",
+      "commit": "538b2b167248c648b2198f2c0d56eced10dfc0cf",
+      "released_at": "2026-09-15T11:23:02+00:00",
+      "parent": "26.2",
+      "manifest": "versions/26.3/delta.json",
+      "default_recipes": 2042,
+      "experimental_recipes": 0,
+      "semantic_sha256": "f73947f9d1fd7e6182a12a1f19acb59242525098a219368cbc016933cd9829ad",
+      "source_sha256": "44b37bc0f08e0ebfb38fe9f57e696a433166782a0910e74e30ca3bd3a39e947b",
+      "delta_counts": {
+        "added": 457,
+        "modified": 143,
+        "removed": 0,
+        "source_changes": 0
+      }
+    }
+  ]
+}

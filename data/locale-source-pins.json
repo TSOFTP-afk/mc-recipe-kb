@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "version": "1.14",
+      "locale": "zh_cn",
+      "source_commit": "379009d77a04bffc05ea7ed86b96a0afbe36ae40",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "5082255a7ff28d01c0e8e566bead8034871f6d6184b9bc76d2575e0a5fa99489"
+    },
+    {
+      "version": "1.14.1",
+      "locale": "zh_cn",
+      "source_commit": "85ba0d5fffc58c984a87b3caa20f9a89b54ddef5",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "5082255a7ff28d01c0e8e566bead8034871f6d6184b9bc76d2575e0a5fa99489"
+    },
+    {
+      "version": "1.14.2",
+      "locale": "zh_cn",
+      "source_commit": "da7b8d36a3d0be0d4f3abe6cadeeedb6f67bc9b3",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "5082255a7ff28d01c0e8e566bead8034871f6d6184b9bc76d2575e0a5fa99489"
+    },
+    {
+      "version": "1.14.3",
+      "locale": "zh_cn",
+      "source_commit": "2652bce9511a13f047e0d3399108b231fb95475d",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "5082255a7ff28d01c0e8e566bead8034871f6d6184b9bc76d2575e0a5fa99489"
+    },
+    {
+      "version": "1.14.4",
+      "locale": "zh_cn",
+      "source_commit": "20adb4fbca20d6d09d1f188c2f6501dac59dc573",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "5082255a7ff28d01c0e8e566bead8034871f6d6184b9bc76d2575e0a5fa99489"
+    },
+    {
+      "version": "1.15",
+      "locale": "zh_cn",
+      "source_commit": "88406d1db7f79e6f2050d14fd4ea4a3669ae3635",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "9bb88fd6d9fac6020910078de09151d989d91dfdf32ae7f616f2df39c57a743c"
+    },
+    {
+      "version": "1.15.1",
+      "locale": "zh_cn",
+      "source_commit": "993d80a4bf2130a07851778359d6d052bb193446",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "9bb88fd6d9fac6020910078de09151d989d91dfdf32ae7f616f2df39c57a743c"
+    },
+    {
+      "version": "1.15.2",
+      "locale": "zh_cn",
+      "source_commit": "4b099f71f7c64309de6a249ebca1513e1c4f3d0c",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "9bb88fd6d9fac6020910078de09151d989d91dfdf32ae7f616f2df39c57a743c"
+    },
+    {
+      "version": "1.16",
+      "locale": "zh_cn",
+      "source_commit": "41858de82da6fffaf93a650a19c14cfc07c0d5f4",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.16.1",
+      "locale": "zh_cn",
+      "source_commit": "8e958a213bff79817377ecd117a9cb2b2f2a3956",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.16.2",
+      "locale": "zh_cn",
+      "source_commit": "52fbb2b41be91a9a36d953078d150ca5c46b0581",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.16.3",
+      "locale": "zh_cn",
+      "source_commit": "71a2e5b2f2f19450d69a5be7c9fec7610c3b4f91",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.16.4",
+      "locale": "zh_cn",
+      "source_commit": "ad71188ff554929d767e9ba89e2445add7d9c8dd",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.16.5",
+      "locale": "zh_cn",
+      "source_commit": "63b9c612b4a860131c72d8c24b3f3f12fabf981b",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "e47cdd6a5af65a70eaa95744b3dca55a5afe7ae5a9b78ef41cbaa09616eae51f"
+    },
+    {
+      "version": "1.17",
+      "locale": "zh_cn",
+      "source_commit": "08b09e5eba7e838855062610424915712716a434",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "742ee5342f45efbe3cb78cf1799211c948665b24ce986d6be02b230f9ee7e10c"
+    },
+    {
+      "version": "1.17.1",
+      "locale": "zh_cn",
+      "source_commit": "39b61839ef6a2eb9df5f5ee39b2e10b2eb82b2fe",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "742ee5342f45efbe3cb78cf1799211c948665b24ce986d6be02b230f9ee7e10c"
+    },
+    {
+      "version": "1.18",
+      "locale": "zh_cn",
+      "source_commit": "34552336a475e03bf7c480f71f07c90355207958",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "9a82de7991aaf1f2b48dd6730dff7589207a8803b8da0e01994fd94d024ac6eb"
+    },
+    {
+      "version": "1.18.1",
+      "locale": "zh_cn",
+      "source_commit": "6d496b1a91476c4fdd45fdb093d0319141f9c109",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "9a82de7991aaf1f2b48dd6730dff7589207a8803b8da0e01994fd94d024ac6eb"
+    },
+    {
+      "version": "1.18.2",
+      "locale": "zh_cn",
+      "source_commit": "966a293bf9ca2590f73b4207caed989de3aed1a0",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "f4f0b34b08ac0c254e34a68dc730a111d3b682f7a8dd8c9189142e18dfbdfa31"
+    },
+    {
+      "version": "1.19",
+      "locale": "zh_cn",
+      "source_commit": "249cd3d841924ea0b52280d8816188c90f9e6c49",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "2c513923691f10bf0ca4b4a85380402f7c89a24d963092a5aa9f229bd2c0b5b2"
+    },
+    {
+      "version": "1.19.1",
+      "locale": "zh_cn",
+      "source_commit": "28c9243812dbb87e5a99458e257c042a023f6f30",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "d390006d39b38fb9fa1713f6ceb5493348bd33bb0523602d751e69a89909c100"
+    },
+    {
+      "version": "1.19.2",
+      "locale": "zh_cn",
+      "source_commit": "7c8fb06018888d8435ccafd91162c132d90806a2",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "d390006d39b38fb9fa1713f6ceb5493348bd33bb0523602d751e69a89909c100"
+    },
+    {
+      "version": "1.19.3",
+      "locale": "zh_cn",
+      "source_commit": "1c5c66fbb76cb8b906328465bdd53c411c13ed7f",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "4ddc1e955a13611e7e7665465809b9749f082e7491ceab2c33ca9fe725dd6425"
+    },
+    {
+      "version": "1.19.4",
+      "locale": "zh_cn",
+      "source_commit": "58e620b5ea6846351ee133c3f7e9b327e5ef09d0",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "d0254dbac81a5393a752c354eeb9f166b0423d4530d2f9f7b049842ded98b642"
+    },
+    {
+      "version": "1.20",
+      "locale": "zh_cn",
+      "source_commit": "98f09be085b3ba6d97df03fa2c67562b095b4635",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "c616a1045dc81de84ff1a3507f653a400c09da196153a8c968b0539efc46a9ec"
+    },
+    {
+      "version": "1.20.1",
+      "locale": "zh_cn",
+      "source_commit": "906b6e49f59f4b07a809632c061f9b334b7eb764",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "c616a1045dc81de84ff1a3507f653a400c09da196153a8c968b0539efc46a9ec"
+    },
+    {
+      "version": "1.20.2",
+      "locale": "zh_cn",
+      "source_commit": "ee6bcb85b9f913f443f21d47d53a435f95e26596",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "8a4916e78797e14e965b2b05e1a9e464dfef5e53891bbc9c70a10daf4b5bbb12"
+    },
+    {
+      "version": "1.20.3",
+      "locale": "zh_cn",
+      "source_commit": "3c75e584d5d1359aeec6dc3f7fdcf6a0a00dcd11",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "224deee114f9b9dacbdae2a6ef2bd1b13f86bbe27fdf98bf64da86eae38282f5"
+    },
+    {
+      "version": "1.20.4",
+      "locale": "zh_cn",
+      "source_commit": "18b6aa186e32927ed1fc9a6b9e6edeed6ea8eeb6",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "224deee114f9b9dacbdae2a6ef2bd1b13f86bbe27fdf98bf64da86eae38282f5"
+    },
+    {
+      "version": "1.20.5",
+      "locale": "zh_cn",
+      "source_commit": "ad0f349b6f0d4258eb443a07ff5f91bc6ef72dfc",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "66ecd35ddc5afe1d690b1a8b00db336d19acd610f99c6f2d3327dfae98d5beec"
+    },
+    {
+      "version": "1.20.6",
+      "locale": "zh_cn",
+      "source_commit": "6ee4f48b3846e82f1ef44951eb3c95ca4cccb80b",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "66ecd35ddc5afe1d690b1a8b00db336d19acd610f99c6f2d3327dfae98d5beec"
+    },
+    {
+      "version": "1.21",
+      "locale": "zh_cn",
+      "source_commit": "5990a049c453ce4c612ee039fb331bfffa3bb14b",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "583d8eeb502125ab4c4d0a9a06322eb6948633f3e22e4fe71ddbfae42258efd2"
+    },
+    {
+      "version": "1.21.1",
+      "locale": "zh_cn",
+      "source_commit": "451045f224aefbb4d2f91b1adf04f9a04df40820",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "11ab9aa49010507c32b4fa1f710645c580fd3c2096e3b87a8a1964cb93006a4d"
+    },
+    {
+      "version": "1.21.2",
+      "locale": "zh_cn",
+      "source_commit": "fdfec38d4bb55f71b988114fba2f94e2fc963089",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "ef8f2c31393d58fb3ec55e9ee8d83c75597c5ed2f84a67345384e3984cd82869"
+    },
+    {
+      "version": "1.21.3",
+      "locale": "zh_cn",
+      "source_commit": "98ac808fc7f3f7c8fc94f1114948d2d570032aa7",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "ef8f2c31393d58fb3ec55e9ee8d83c75597c5ed2f84a67345384e3984cd82869"
+    },
+    {
+      "version": "1.21.4",
+      "locale": "zh_cn",
+      "source_commit": "12b05227c31b64d4d5fd7cf3696e750e8ab5cd4a",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "aad9b02507105f267815d7fcede3550d800c83d5e5e9e34ef2f9fec71f82e052"
+    },
+    {
+      "version": "1.21.5",
+      "locale": "zh_cn",
+      "source_commit": "8a0d4b5eb7d8768b7bdeb55d2280dc98512aac05",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "bd3b92ebd97c4a5132975ca953afd978a4fada5fc8f542a11990a4ca2e6639ee"
+    },
+    {
+      "version": "1.21.6",
+      "locale": "zh_cn",
+      "source_commit": "26acd3f566e15507a5ade696fe1b07be540db867",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "2dc7ca9699ad55cbf80da3ea5552da14a0ed085728c17a45c0cd7b58c92a1d02"
+    },
+    {
+      "version": "1.21.7",
+      "locale": "zh_cn",
+      "source_commit": "11622e362247f925a867faf7cf85b5e0c51fde1b",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "0ffbcdf3bfc2b76ed729758f1a5e297a2ce05713a8c4e186524c87c6b8682700"
+    },
+    {
+      "version": "1.21.8",
+      "locale": "zh_cn",
+      "source_commit": "585997f30c3a1f85542d1a637d9307011c7e7fc4",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "0ffbcdf3bfc2b76ed729758f1a5e297a2ce05713a8c4e186524c87c6b8682700"
+    },
+    {
+      "version": "1.21.9",
+      "locale": "zh_cn",
+      "source_commit": "6275b25645f31d5d34431cee6c12db0a612ce336",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "7087e6475927ce8e56cc06df2eab991b4ccc9bdd95ac342c480e048031f08e90"
+    },
+    {
+      "version": "1.21.10",
+      "locale": "zh_cn",
+      "source_commit": "5e077fd12f0941de1893d848c0dbbb80139f25bb",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "7087e6475927ce8e56cc06df2eab991b4ccc9bdd95ac342c480e048031f08e90"
+    },
+    {
+      "version": "1.21.11",
+      "locale": "zh_cn",
+      "source_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "cc48e6402b9afb6dac896a1a32a1e0e585a00c1880b28acde264c5e375294251"
+    },
+    {
+      "version": "26.1",
+      "locale": "zh_cn",
+      "source_commit": "fe583fc51f0176c8aea4ad293167443887e5070e",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "613d9208df6b181a6d4d9c18b335124e7e2eae351006c38dc333fb306089a06a"
+    },
+    {
+      "version": "26.1.1",
+      "locale": "zh_cn",
+      "source_commit": "0c14ff9e3eb10558719d96f133a75da4f177c521",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "b20c00117cbc1f86d7b5b2a386fae6373c5081890c958407ae702fb296d194cc"
+    },
+    {
+      "version": "26.1.2",
+      "locale": "zh_cn",
+      "source_commit": "394aa1bf4c0fad7c76af57abadff6ded12aa411b",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "87aca0fcedb98cc441d4c8ec577f62d5efa522fa9c001f6a9b85185df4bda011"
+    },
+    {
+      "version": "26.2",
+      "locale": "zh_cn",
+      "source_commit": "a4151022c4c3870ac75e8d3a90e5c28e81137b60",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "16f7baeff4c283273e0736c9b8d4bd645e52cf4b98b810b57cb7f419ac187fa7"
+    },
+    {
+      "version": "26.3",
+      "locale": "zh_cn",
+      "source_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+      "path": "assets/minecraft/lang/zh_cn.json",
+      "sha256": "b12f4995cd3d5db26a53a3ff06bf077d955a8aebaa25393679bdde6ab8e9d9ef"
+    }
+  ]
+}
