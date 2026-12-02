@@ -233,7 +233,18 @@ def write_delta(root, version, current, prior):
     manifest.write_bytes(content.encode("utf-8"))
 
 
+def archive_filesystem_path(path):
+    absolute = os.path.abspath(path)
+    if os.name != "nt" or absolute.startswith("\\\\?\\"):
+        return Path(absolute)
+    if absolute.startswith("\\\\"):
+        return Path("\\\\?\\UNC\\" + absolute[2:])
+    return Path("\\\\?\\" + absolute)
+
+
 def prepare(pins, git_dir, archive):
+    # Deep datapack paths can exceed MAX_PATH in the staging directory.
+    archive = archive_filesystem_path(archive)
     raw_pins = pins.read_bytes().replace(b"\r\n", b"\n")
     versions = read_pins(raw_pins)
     ensure_git(git_dir, versions)
